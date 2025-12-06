@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>Tree Plantieson</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link rel="shortcut icon" href="asset/logo.jpg" type="image/x-icon">
+</head>
+<body>
+    <!-- navbar start -->
+ <div class="navbar bg-base-100 shadow-sm">
+  <div class="navbar-start">
+    <div class="dropdown">
+      <div tabindex="0" role="button" class="btn btn-ghost lg:hidden">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"> <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h8m-8 6h16" /> </svg>
+      </div>
+      <ul
+        tabindex="-1"
+        class="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow">
+       <li><a href="index.html">Home</a></li>
+        <li><a href="About.html">About</a></li>
+         <li><a href="Prodect.html">Prodect</a></li>
+          <li><a href="Services.html">service</a></li>
+           <li><a href="Blog.html">Bolg</a></li>
+            <li><a href="Contact.html">Concotat</a></li>
+      </ul>
+    </div>
+    <a class="btn btn-ghost text-xl">Tree Plantieson</a>
+  </div>
+  <div class="navbar-center hidden lg:flex">
+    <ul class="menu menu-horizontal px-1">
+      <li><a href="index.html">Home</a></li>
+        <li><a href="About.html">About</a></li>
+         <li><a href="Prodect.html">Prodect</a></li>
+          <li><a href="Services.html">service</a></li>
+           <li><a href="Blog.html">Bolg</a></li>
+            <li><a href="Contact.html">Concotat</a></li>
+          </ul>
+  </div>
+  <div class="navbar-end">
+  </div>
+</div>
+ <section class="py-12 px-6">
+        <h2 class="text-3xl font-bold text-center mb-8">Featured Categories</h2>
+
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-8 max-w-6xl mx-auto">
+
+            <!-- Indoor -->
+            <div class="bg-white shadow rounded-lg overflow-hidden">
+                <img src="https://images.pexels.com/photos/308453/pexels-photo-308453.jpeg"
+                     class="h-48 w-full object-cover">
+                <div class="p-4 text-center font-semibold">Indoor Plants</div>
+            </div>
+
+            <!-- Outdoor -->
+            <div class="bg-white shadow rounded-lg overflow-hidden">
+                <img src="https://images.pexels.com/photos/1022923/pexels-photo-1022923.jpeg"
+                     class="h-48 w-full object-cover">
+                <div class="p-4 text-center font-semibold">Outdoor Plants</div>
+            </div>
+
+            <!-- Flowering -->
+            <div class="bg-white shadow rounded-lg overflow-hidden">
+                <img src="https://images.pexels.com/photos/36764/marguerite-daisy-beautiful-beauty.jpg"
+                     class="h-48 w-full object-cover">
+                <div class="p-4 text-center font-semibold">Flowering Plants</div>
+            </div>
+
+            <!-- Medicinal -->
+            <div class="bg-white shadow rounded-lg overflow-hidden">
+                <img src="https://images.pexels.com/photos/6208082/pexels-photo-6208082.jpeg"
+                     class="h-48 w-full object-cover">
+                <div class="p-4 text-center font-semibold">Medicinal Plants</div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ===========================
+          SEASONAL SALE
+    ============================ -->
+    <section class="py-16 bg-green-100 text-center">
+        <h2 class="text-4xl font-bold mb-4">🌿 Seasonal Sale!</h2>
+        <p class="text-xl mb-6">Get up to <span class="font-bold text-green-700">40% OFF</span> on selected plants</p>
+        <button class="px-8 py-3 bg-green-600 text-white rounded-full text-lg hover:bg-green-700 transition">
+            Shop Now
+        </button>
+    </section>
+
+    <!-- ===========================
+          SHOP INTRODUCTION
+    ============================ -->
+    <section class="py-12 px-6 max-w-4xl mx-auto">
+        <h2 class="text-3xl font-bold text-center mb-4">Who We Are</h2>
+        <p class="text-center text-lg leading-relaxed">
+            At GreenLeaf Plant Shop, we believe every home deserves a touch of nature.
+            We provide healthy indoor and outdoor plants, gardening tools, and eco-friendly products.
+            Whether you’re a beginner or a plant expert — we’re here to help you grow a beautiful green space.
+        </p>
+    </section>
+
+    <!-- ===========================
+          CUSTOMER REVIEWS (AUTO SCROLL)
+    ============================ -->
+    <section class="py-14 bg-white">
+        <h2 class="text-3xl font-bold text-center mb-8">What Our Customers Say</h2>
+
+        <div class="overflow-hidden relative w-full max-w-3xl mx-auto">
+            <div id="reviews" class="space-y-6 transition-all duration-700">
+
+                <div class="bg-green-50 p-6 rounded shadow">
+                    ⭐⭐⭐⭐⭐ <br>
+                    "Amazing quality plants and great delivery service!"
+                    <span class="block mt-2 font-semibold">– Ayesha</span>
+                </div>
+
+                <div class="bg-green-50 p-6 rounded shadow">
+                    ⭐⭐⭐⭐⭐ <br>
+                    "Beautiful collection, highly recommended!"
+                    <span class="block mt-2 font-semibold">– Rohit</span>
+                </div>
+
+                <div class="bg-green-50 p-6 rounded shadow">
+                    ⭐⭐⭐⭐⭐ <br>
+                    "Best plant shop I’ve ever ordered from. Healthy plants!"
+                    <span class="block mt-2 font-semibold">– Meera</span>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+
+<footer class="footer sm:footer-horizontal footer-center bg-base-300 text-base-content p-4">
+  <aside>
+    <p>Copyright © {new Date().getFullYear()} - All right reserved by ACME Industries Ltd</p>
+  </aside>
+</footer>
+</body>
+</html>
